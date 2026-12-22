@@ -1,0 +1,12 @@
+allowBuilds:
+  "@google/genai": false
+  cpu-features: false
+  protobufjs: false
+  ssh2: false
+
+# Security fixes for versions @earendil-works/pi-coding-agent pins exactly (Dependabot)
+overrides:
+  "cross-spawn@>=7.0.0 <7.1.1": ">=7.1.1 <8"
+  "glob@>=13.0.0 <13.0.7": ">=13.0.7 <14"
+  "semver@>=7.0.0 <7.8.6": ">=7.8.6 <8"
+  "undici@>=8.0.0 <8.12.2": ">=8.12.2 <9"
