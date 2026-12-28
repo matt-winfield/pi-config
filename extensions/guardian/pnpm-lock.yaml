@@ -530,8 +530,8 @@ packages:
     resolution: {integrity: sha512-dRB78srN/l6gqWulah9SrxeYnxeddIG30+GOqK/9OlLVyLg3HPnr6SqOWTWOXKRwC2eGYCkZ59NNuSgvSrpgOA==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  node-forge@1.4.5:
-    resolution: {integrity: sha512-z5BfO63F15VDXH2JaidFCClCyILPNIKoy1IewBTLXecAmQGNsSGbepQR+jOpam3QXvs94vj1VP6j6i4QtOojmA==}
+  node-forge@1.5.0:
+    resolution: {integrity: sha512-tgu4P1sZf7VLoFb6MYApMTG1R2wEItBN7GFtY180fgwO7ePGH7yIzRK97YsRiRJJZZTwEFOHnz+naCvz8DJgMQ==}
     engines: {node: '>= 6.13.0'}
 
   openai@6.26.0:
@@ -894,7 +894,7 @@ snapshots:
   '@earendil-works/gondolin@0.12.0':
     dependencies:
       cbor2: 2.3.0
-      node-forge: 1.4.5
+      node-forge: 1.5.0
       ssh2: 1.17.0
       undici: 6.29.2
     optionalDependencies:
@@ -1301,7 +1301,7 @@ snapshots:
       fetch-blob: 3.2.0
       formdata-polyfill: 4.0.10
 
-  node-forge@1.4.5: {}
+  node-forge@1.5.0: {}
 
   openai@6.26.0(ws@8.23.4)(zod@4.6.7):
     optionalDependencies:
